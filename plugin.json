@@ -1,0 +1,29 @@
+{
+  "name": "towardstrust",
+  "displayName": "TowardsTrust",
+  "version": "1.0.0",
+  "description": "Visitor and risk intelligence for modern web applications and agents. Verify Anycast DNS, implement progressive /prevent + /identity protection, and audit human, bot, CVE, and advertising traffic from Antigravity.",
+  "author": {
+    "name": "TowardsTrust",
+    "url": "https://towardstrust.io"
+  },
+  "homepage": "https://towardstrust.io/en/docs",
+  "repository": "https://github.com/towardstrust/antigravity-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "category": "Developer Tools",
+  "keywords": [
+    "towardstrust",
+    "security",
+    "bot-detection",
+    "fraud",
+    "traffic",
+    "dns",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Check my TowardsTrust domain DNS and progressive /prevent + /identity integration health.",
+    "Implement TowardsTrust /prevent and /identity in this project and verify live requests arrive.",
+    "Summarize my site's 7-day traffic overview across bots, security posture, CVEs, and ad clicks."
+  ]
+}
